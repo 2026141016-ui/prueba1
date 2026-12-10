@@ -1,0 +1,20 @@
+Auto-merging descripcion.txt
+CONFLICT (content): Merge conflict in descripcion.txt
+Automatic merge failed; fix conflicts and then commit the result.
+Conflicto detectado y verificado en descripcion.txt.
+Resultado integrado: YATU: proyecto academico de Sketchware Pro con evidencia de respaldo y pruebas.
+Historial de la simulacion (no es evidencia de colaboracion humana):
+*   3dfad09 Merge branch 'feature/validaciones'
+|\  
+| *   746734e resolver conflicto conservando ambas ideas
+| |\  
+| |/  
+|/|   
+* |   b5258e1 Merge branch 'feature/documentacion'
+|\ \  
+| * | 90cee5d mejorar descripcion
+|/ /  
+| * b77be12 describir validaciones
+|/  
+* 882cee7 base de la demostracion
+

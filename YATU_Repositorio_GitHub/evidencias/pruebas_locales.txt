@@ -1,0 +1,14 @@
+test_archivo_alterado (test_verificar.VerificadorTest.test_archivo_alterado) ... ok
+test_componentes_duplicados (test_verificar.VerificadorTest.test_componentes_duplicados) ... ok
+test_estructura_incompleta (test_verificar.VerificadorTest.test_estructura_incompleta) ... ok
+test_hash_invalido (test_verificar.VerificadorTest.test_hash_invalido) ... ok
+test_metadatos_originales (test_verificar.VerificadorTest.test_metadatos_originales) ... ok
+test_respaldo_valido (test_verificar.VerificadorTest.test_respaldo_valido) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK
+Metadatos: YATU v1.0 (com.my.newproject)
+Respaldo original: SHA-256 y CRC correctos; entradas: 18
+b593dba7ddb86595e102c55e1c29b1bf0c84d3522b25e50865c99d5b31d7b718

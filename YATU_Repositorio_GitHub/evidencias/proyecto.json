@@ -1,0 +1,52 @@
+{
+  "aplicacion": "YATU",
+  "proyecto": "NewProject",
+  "paquete": "com.my.newproject",
+  "version_original": "1.0",
+  "codigo_version": "1",
+  "sha256": "b593dba7ddb86595e102c55e1c29b1bf0c84d3522b25e50865c99d5b31d7b718",
+  "bytes": 33343,
+  "entradas": 18,
+  "componentes": [
+    {
+      "pantalla": "main.xml",
+      "id": "linear1",
+      "tipo": 0,
+      "texto": ""
+    },
+    {
+      "pantalla": "main.xml",
+      "id": "linear2",
+      "tipo": 0,
+      "texto": ""
+    },
+    {
+      "pantalla": "main.xml",
+      "id": "linear3",
+      "tipo": 0,
+      "texto": ""
+    },
+    {
+      "pantalla": "main.xml",
+      "id": "linear4",
+      "tipo": 0,
+      "texto": ""
+    },
+    {
+      "pantalla": "main.xml",
+      "id": "textview1",
+      "tipo": 4,
+      "texto": "YANDEL MOD"
+    },
+    {
+      "pantalla": "main.xml_fab",
+      "id": "_fab",
+      "tipo": 16,
+      "texto": ""
+    }
+  ],
+  "pantallas": [
+    "main"
+  ],
+  "nota": "Metadatos y campos seleccionados del respaldo original; no son una exportacion completa de Java/XML. El SWB se conserva por separado."
+}
